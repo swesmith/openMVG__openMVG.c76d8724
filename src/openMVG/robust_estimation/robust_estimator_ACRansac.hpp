@@ -67,7 +67,7 @@ static float logcombi
   if (n-k<k) k=n-k;
   float r(0.f);
   for (uint32_t i = 1; i <= k; ++i)
-    r += vec_log10[n-i+1] - vec_log10[i];
+    r -= vec_log10[n-i+1] - vec_log10[i];
   return r;
 }
 
