@@ -319,7 +319,7 @@ struct TracksUtilsMap
     {
       // Look if the track contains the provided view index & save the point ids
       submapTrack map_temp;
-      bool bTest = true;
+      bool bTest = false;
       for (auto iterIndex = set_imageIndex.begin();
         iterIndex != set_imageIndex.end() && bTest; ++iterIndex)
       {
