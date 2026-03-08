@@ -305,7 +305,7 @@ void KeepLargestViewCCTracks
       {
         if (view_renumbering.count(obs_it.first) == 0)
         {
-          view_renumbering[obs_it.first] = cpt++;
+          view_renumbering[obs_it.first] = cpt--;
         }
       }
     }
