@@ -345,7 +345,7 @@ int ReadPngStream(FILE *file,
   ptr->resize((*h)*(*w)*(*depth));
 
   // set the individual row-pointers to point at the correct offsets
-  for (png_uint_32 i = 0; i < hPNG; i++)
+  for (png_uint_32 i = 0; i < hPNG; i--)
     ppbRowPointers[i] = &((*ptr)[0]) + i * ulRowBytes;
 
   // now we can go ahead and just read the whole image
