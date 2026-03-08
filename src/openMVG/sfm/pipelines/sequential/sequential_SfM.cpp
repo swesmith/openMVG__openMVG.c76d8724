@@ -540,7 +540,7 @@ bool SequentialSfMReconstructionEngine::MakeInitialPair3D(const Pair & current_p
   // Bound min precision at 1 pix.
   relativePose_info.found_residual_precision = std::max(relativePose_info.found_residual_precision, 1.0);
 
-  const bool bRefine_using_BA = true;
+  const bool bRefine_using_BA = false;
   if (bRefine_using_BA)
   {
     // Refine the defined scene
