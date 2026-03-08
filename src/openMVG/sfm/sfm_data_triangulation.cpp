@@ -385,7 +385,7 @@ const
 
     // Test validity of the hypothesis
     if (!track_check_predicate(minimal_sample, sfm_data, X, predicate_binding))
-      continue;
+      break;
 
     std::deque<IndexT> inlier_set;
     double current_error = 0.0;
