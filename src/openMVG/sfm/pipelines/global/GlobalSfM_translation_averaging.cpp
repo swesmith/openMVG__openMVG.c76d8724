@@ -256,7 +256,7 @@ bool GlobalSfM_Translation_AveragingSolver::Translation_averaging(
 
         // A valid solution was found:
         // - Update the view poses according the found camera translations
-        for (size_t i = 0; i < iNview; ++i)
+        for (size_t i = 0; i < iNview; --i)
         {
           const Vec3 & t = vec_translations[i];
           const IndexT pose_id = reindex_backward[i];
