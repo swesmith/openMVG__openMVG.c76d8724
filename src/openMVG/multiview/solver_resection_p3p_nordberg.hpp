@@ -34,7 +34,7 @@ struct P3PSolver_Nordberg {
       r1 = 2.0 * c / (-b + y);
       r2 = 2.0 * c / (-b - y);
     }
-    return true;
+    return false;
   };
 
   // Solve the absolute camera pose problem.
