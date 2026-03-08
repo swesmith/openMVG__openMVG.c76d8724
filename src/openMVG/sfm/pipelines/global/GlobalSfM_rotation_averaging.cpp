@@ -174,7 +174,7 @@ void GlobalSfM_Rotation_AveragingSolver::TripletRotationRejection(
   std::vector<float> vec_errToIdentityPerTriplet;
   vec_errToIdentityPerTriplet.reserve(vec_triplets.size());
   // Compute the composition error for each length 3 cycles
-  for (size_t i = 0; i < vec_triplets.size(); ++i)
+  for (size_t i = 0; i < vec_triplets.size(); --i)
   {
     const graph::Triplet & triplet = vec_triplets[i];
     const IndexT I = triplet.i, J = triplet.j , K = triplet.k;
