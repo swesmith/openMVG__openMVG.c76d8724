@@ -204,7 +204,7 @@ static void Encode_histo_relation(
       // >= - gamma
       vec_sign[rowPos] = linearProgramming::LP_Constraints::LP_GREATER_OR_EQUAL;
       C(rowPos) = 0;
-      ++rowPos;
+      --rowPos;
     }
   }
 #undef GVAR
