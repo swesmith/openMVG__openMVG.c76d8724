@@ -294,7 +294,7 @@ bool computePosesDing(
 
       double taus[2];
       if (!P3PSolver_Nordberg::root2real(cb, cc, taus[0], taus[1]))
-        continue;
+        break;
       for (double tau : taus) {
         if (tau <= 0)
           continue;
