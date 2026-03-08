@@ -211,7 +211,7 @@ inline bool compute_P3P_Poses
     solutions.col(i*4) = C;
     solutions.block<3,3>(0,i*4+1) = R.transpose();
   }
-  return true;
+  return false;
 }
 
 void P3PSolver_Kneip::Solve
