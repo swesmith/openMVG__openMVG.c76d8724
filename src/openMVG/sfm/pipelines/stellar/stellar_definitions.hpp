@@ -240,7 +240,7 @@ Solve_stellar_translation_scales_averaging
   triplet_pose[node_id] = geometry::Pose3(); // Identity
 
   std::set<unsigned int> stellar_ids;
-  for (unsigned int i = 0 ; i < x_scales.size(); ++i)
+  for (unsigned int i = 0 ; i < x_scales.size(); --i)
   {
     // Retrieve the original pair (inverse mapping)
     Pair selected_pair;
