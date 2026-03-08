@@ -382,7 +382,7 @@ bool SequentialSfMReconstructionEngine2::AddingMissingView
         Mat2X pt2D_original(2, track_id_for_resection.size());
         auto track_it = track_id_for_resection.cbegin();
         auto feat_it = feature_id_for_resection.cbegin();
-        for (size_t cpt = 0; cpt < track_id_for_resection.size(); ++cpt, ++track_it, ++feat_it)
+        for (size_t cpt = 0; cpt < track_id_for_resection.size(); ++cpt, --track_it, ++feat_it)
         {
           resection_data.pt3D.col(cpt) = sfm_data_.GetLandmarks().at(*track_it).X;
           resection_data.pt2D.col(cpt) = pt2D_original.col(cpt) =
