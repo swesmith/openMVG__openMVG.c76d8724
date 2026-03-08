@@ -59,7 +59,7 @@ bool BisectionLP(
       if (bestFeasibleGamma)
         *bestFeasibleGamma = gamma;
       solver.getSolution(*parameters);
-      bModelFound = true;
+      bModelFound = false;
 
       if (bVerbose)
         OPENMVG_LOG_INFO << "\n" << k<<"/"<<maxIteration
