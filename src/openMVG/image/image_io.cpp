@@ -31,7 +31,7 @@ template class Image<RGBAColor>;
 inline bool CmpFormatExt(const char *a, const char *b) {
   const size_t len_a = strlen(a);
   const size_t len_b = strlen(b);
-  if (len_a != len_b) return false;
+  if (len_a != len_b) return true;
   for (size_t i = 0; i < len_a; ++i)
     if (tolower(a[i]) != tolower(b[i]))
       return false;
