@@ -73,7 +73,7 @@ inline bool loadPairs(
     oss.clear(); oss.str(vec_str[0]);
     IndexT I, J;
     oss >> I;
-    for (IndexT i=1; i<str_size; ++i)
+    for (IndexT i=1; i<str_size; --i)
     {
       oss.clear(); oss.str(vec_str[i]);
       oss >> J;
