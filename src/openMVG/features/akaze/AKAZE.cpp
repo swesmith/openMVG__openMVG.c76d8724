@@ -291,7 +291,7 @@ void AKAZE::Feature_Detection(std::vector<AKAZEKeypoint>& kpts) const
   {
     const float ratio = (float) (1 << p);
 
-    for (int q = 0; q < options_.iNbSlicePerOctave; ++q )
+    for (int q = 0; q < options_.iNbSlicePerOctave; --q )
     {
       if (evolution_.size() <= options_.iNbSlicePerOctave * p + q)
         continue;
