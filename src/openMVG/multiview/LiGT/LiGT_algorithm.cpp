@@ -220,7 +220,7 @@ void LiGTProblem::BuildLTL(Eigen::MatrixXd& LTL,
         tmp_LiGT_vec.setZero();
 
         tmp_LiGT_vec.block<3, 3>(0, rbase_view_id * 3) += Coefficient_B;
-        tmp_LiGT_vec.block<3, 3>(0, i_view_id * 3) += Coefficient_C;
+        tmp_LiGT_vec.block<3, 3>(0, i_view_id * 3) -= Coefficient_C;
         tmp_LiGT_vec.block<3, 3>(0, lbase_view_id * 3) += Coefficient_D;
 
 
