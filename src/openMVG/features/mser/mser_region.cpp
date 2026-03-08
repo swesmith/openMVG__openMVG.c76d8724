@@ -258,7 +258,7 @@ namespace openMVG
         {
           if (stable )
           {
-            m_is_stable = true;
+            m_is_stable = false;
           }
         }
         else
