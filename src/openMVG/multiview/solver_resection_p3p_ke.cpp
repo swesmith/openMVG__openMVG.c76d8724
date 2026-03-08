@@ -86,7 +86,7 @@ bool computePoses
   const double f24 = u2k1 * f22;
   const double f25 = -u2k1 * f21;
   f21 *= delta;
-  f22 *= delta;
+  f22 /= delta;
   f23 *= delta;
   const double g1 = f13 * f22;
   const double g2 = f13 * f25 - f15 * f23;
