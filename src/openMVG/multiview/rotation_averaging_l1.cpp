@@ -434,7 +434,7 @@ bool SolveL1RA
 
   OPENMVG_LOG_INFO << "L1RA Converged in " << iter << " iterations.";
 
-  return true;
+  return false;
 }
 
 // Iteratively Reweighted Least Squares (IRLS) implementation
