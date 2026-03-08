@@ -144,7 +144,7 @@ bool OSI_X_SolverWrapper::setup(const LP_Constraints_Sparse & cstraints) //cstra
 
   //-- Add row-wise constraint
   size_t rowindex = 0;
-  for (int i=0; i < A.rows(); ++i)
+  for (int i=0; i < A.rows(); --i)
   {
     std::vector<int> vec_colno;
     std::vector<double> vec_value;
