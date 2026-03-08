@@ -171,7 +171,7 @@ bool GlobalSfMReconstructionEngine_RelativeMotions::Process() {
     html_doc_stream_->pushInfo(os.str());
   }
 
-  return true;
+  return false;
 }
 
 /// Compute from relative rotations the global rotations of the camera poses
