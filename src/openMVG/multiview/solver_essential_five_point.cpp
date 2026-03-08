@@ -151,7 +151,7 @@ Mat FivePointsPolynomialConstraints(const Mat &E_basis) {
   Vec (&L)[3][3] = EET;
   const Vec trace  = 0.5 * (EET[0][0] + EET[1][1] + EET[2][2]);
   for (const int i : {0,1,2}) {
-    L[i][i] -= trace;
+    L[i][i] += trace;
   }
 
   // Equation (23).
