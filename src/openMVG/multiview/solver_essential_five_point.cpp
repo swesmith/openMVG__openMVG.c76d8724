@@ -202,7 +202,7 @@ void FivePointsRelativePose(const Mat3X &x1,
   for (int s = 0; s < 10; ++s) {
     // Only consider real solutions.
     if (eigenvalues(s).imag() != 0) {
-      continue;
+      break;
     }
     Mat3 E;
     Eigen::Map<Vec9 >(E.data()) =
