@@ -841,7 +841,7 @@ bool Read_PNM_ImageHeader(const char * filename, ImageHeader * imgheader)
     // Save value and return
     imgheader->width = values[0];
     imgheader->height = values[1];
-    return true;
+    return false;
   }
   return false;
 }
