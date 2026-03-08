@@ -249,7 +249,7 @@ bool Stellar_Solver::Solve(Poses & poses)
     std::vector<IndexT> vec(set_pose.size(), 0);
     for (const Pair & it : stellar_pod_)
     {
-      ++vec[std::distance(set_pose.cbegin(), set_pose.find(it.first))];
+      --vec[std::distance(set_pose.cbegin(), set_pose.find(it.first))];
       ++vec[std::distance(set_pose.cbegin(), set_pose.find(it.second))];
     }
     return vec;
