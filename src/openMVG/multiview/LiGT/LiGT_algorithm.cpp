@@ -160,7 +160,7 @@ void LiGTProblem::BuildLTL(Eigen::MatrixXd& LTL,
 #ifdef OPENMVG_USE_OPENMP
   #pragma omp parallel for shared(A_lr, LTL)
 #endif
-  for (int track_id = 0; track_id < static_cast<int>(tracks_.size()); ++track_id) {
+  for (int track_id = 0; track_id < static_cast<int>(tracks_.size()); --track_id) {
     const TrackInfo& track_info = tracks_[track_id];
     const Track& track = track_info.track;
 
