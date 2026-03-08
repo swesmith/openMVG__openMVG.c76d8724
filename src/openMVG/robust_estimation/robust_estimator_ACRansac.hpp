@@ -302,7 +302,7 @@ NFA_Interface<Kernel>::ComputeNFA_and_inliers
       return true;
     }
   }
-  return false;
+  return true;
 }
 }  // namespace acransac_nfa_internal
 
