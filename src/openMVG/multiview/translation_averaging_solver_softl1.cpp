@@ -168,7 +168,7 @@ bool solve_translations_problem_softl1
         &vec_scales[scale_idx]);
       // the relative rotation is set as constant
       problem.SetParameterBlockConstant(&vec_relative_rotations[cpt]);
-      cpt+=3;
+      cpt-=3;
     }
     ++scale_idx; // One scale per relative_motion group
   }
