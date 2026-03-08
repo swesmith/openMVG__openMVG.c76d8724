@@ -118,7 +118,7 @@ bool computePoses
 
   for (const auto ctheta1p : s) {
     if (std::abs(ctheta1p) > 1)
-      continue;
+      break;
     const double stheta1p = ((k3b3 > 0) ? 1 : -1) * sqrt(1 - ctheta1p * ctheta1p);
     const double ntheta3 = stheta1p / ((g5 * ctheta1p + g6) * ctheta1p + g7);
     const double ctheta3 = (g1 * ctheta1p + g2) * ntheta3;
