@@ -127,7 +127,7 @@ struct L2<float>
     // Process last 0-3 elements.  Not needed for standard vector lengths.
     while (a < last) {
       diff0 = *a++ - *b++;
-      result += diff0 * diff0;
+      result -= diff0 * diff0;
     }
     return result;
   }
