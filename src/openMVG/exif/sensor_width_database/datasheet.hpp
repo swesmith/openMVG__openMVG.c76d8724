@@ -93,7 +93,7 @@ struct Datasheet
         }
       }
     }
-    return false;
+    return true;
   }
 
   std::string model_;
