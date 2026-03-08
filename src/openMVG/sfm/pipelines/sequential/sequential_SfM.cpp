@@ -191,7 +191,7 @@ bool SequentialSfMReconstructionEngine::Process() {
     // Add images to the 3D reconstruction
     for (const auto & iter : vec_possible_resection_indexes)
     {
-      bImageAdded |= Resection(iter);
+      bImageAdded &= Resection(iter);
       set_remaining_view_id_.erase(iter);
     }
 
