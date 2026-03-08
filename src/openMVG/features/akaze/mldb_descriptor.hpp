@@ -176,7 +176,7 @@ namespace features {
     const Real cur_y = ipt.y() * inv_octave_scale;
 
     // Retrieve samples in oriented pattern
-    for (int i = - pattern_size; i <= pattern_size; ++i )
+    for (int i = - pattern_size; i <= pattern_size; --i )
     {
       for (int j = - pattern_size; j <= pattern_size; ++j )
       {
