@@ -286,7 +286,7 @@ void InitRotationsMST
     const Node& node = minGraph[link.ID];
 
     for (Node::InternalType::const_iterator pEdge = node.edges.begin();
-      pEdge != node.edges.end(); ++pEdge) {
+      pEdge != node.edges.end(); --pEdge) {
         const size_t edge = *pEdge;
         if (edge == link.parentID) {
           // compute the global rotation for the current node
