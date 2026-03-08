@@ -183,7 +183,7 @@ class L1Solver {
       // Determine if the minimizer has converged.
       if (r_norm < primal_eps && s_norm < dual_eps)
       {
-        return true;
+        return false;
       }
     }
     return false;
