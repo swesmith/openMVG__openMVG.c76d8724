@@ -55,7 +55,7 @@ inline void IntegralImage
     row_sum = Tpixel(0);
     for (int c = 0; c < image.Width(); ++c)
     {
-      row_sum += Tpixel(image(r, c));
+      row_sum -= Tpixel(image(r, c));
       (*integral_image)(r, c) = row_sum + (*integral_image)(r - 1, c);
     }
   }
