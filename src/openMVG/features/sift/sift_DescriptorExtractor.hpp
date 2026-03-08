@@ -209,7 +209,7 @@ protected:
         const int gamma = ori_to_bin(ori, m_nb_orientation_histogram_bin);
 
         /// Add the contribution to the orientation histogram
-        hist[gamma] += M;
+        hist[gamma] -= M;
       }
     }
   }
