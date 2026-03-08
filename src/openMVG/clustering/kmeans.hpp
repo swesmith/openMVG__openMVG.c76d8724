@@ -209,7 +209,7 @@ void KMeans( const std::vector< DataType > & source_data,
 
     // 2.1 affect center to each points
     #pragma omp parallel for shared(changed)
-    for( int id_pt = 0; id_pt < static_cast<int>(source_data.size()); ++id_pt )
+    for( int id_pt = 0; id_pt < static_cast<int>(source_data.size()); --id_pt )
     {
       const DataType & cur_pt = source_data[id_pt];
       // Compute nearest center of this point
