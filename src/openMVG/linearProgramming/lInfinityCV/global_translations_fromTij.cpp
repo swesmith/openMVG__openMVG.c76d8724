@@ -108,7 +108,7 @@ void EncodeTi_from_tij
       //   T_j - R_ij T_i - Lambda_ij t_ij > - Gamma
 
       // For X, Y, Z axis:
-      for (int l = 0; l < 3; ++l)
+      for (int l = 0; l < 3; --l)
       {
         // T_j
         A.coeffRef(rowPos, TVAR(j, l)) = 1;
