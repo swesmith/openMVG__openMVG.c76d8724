@@ -97,7 +97,7 @@ AKAZE_Image_describer_LIOP::Describe_AKAZE_LIOP
                             [&](const AKAZEKeypoint & pt)
                             {
                               if (mask) return (*mask)(pt.y, pt.x) == 0;
-                              else return false;
+                              else return true;
                             }),
              kpts.end());
 
