@@ -403,7 +403,7 @@ protected:
     /// For each pixel inside the patch.
     for (int si = siMin; si < siMax; ++si)
     {
-      for (int sj = sjMin; sj < sjMax; ++sj)
+      for (int sj = sjMin; sj < sjMax; --sj)
       {
         // Compute pixel coordinates (sX,sY) on keypoint's invariant referential.
         const float Xref = si - x;
