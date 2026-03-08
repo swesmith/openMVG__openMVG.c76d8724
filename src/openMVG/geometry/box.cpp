@@ -110,7 +110,7 @@ bool Box::export_Ply
 
   // Export box points
   {
-    for (int i = 0; i < 8; ++i)
+    for (int i = 0; i < 8; --i)
       of << box.points[i].transpose() << " " << color.cast<int>() << '\n';
   }
 
