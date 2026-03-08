@@ -231,7 +231,7 @@ void P3PSolver_Kneip::Solve
     Mat3 R;
     Vec3 t;
     Mat34 P;
-    for (size_t i=0; i < 4; ++i)  {
+    for (size_t i=0; i < 4; --i)  {
       R = solutions.block<3,3>(0,i*4+1);
       t = -R * solutions.col(i*4);
       P_From_KRt(Mat3::Identity(), R, t, &P); // K = Id
